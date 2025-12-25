@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aarka Tech Apps</title>
+
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family: Arial, Helvetica, sans-serif;
+  background:#f1f5f9;
+}
+
+/* HEADER */
+.header{
+  background: linear-gradient(90deg,#0d6efd,#00c2ff,#22c55e,#facc15,#f97316,#e11d48);
+  color:#fff;
+  padding:22px;
+  text-align:center;
+  animation: gradientShift 8s infinite linear;
+  background-size: 600% 100%;
+}
+.header h1{
+  margin:0;
+  font-size:22px;
+}
+.header p{
+  margin:6px 0 0;
+  font-size:14px;
+  opacity:.9;
+}
+
+/* Gradient animation */
+@keyframes gradientShift {
+  0%{background-position:0% 50%;}
+  50%{background-position:100% 50%;}
+  100%{background-position:0% 50%;}
+}
+
+/* SECTION */
+.section{
+  background: linear-gradient(90deg,#ffcc00,#34d399);
+  padding:10px 15px;
+  font-weight:bold;
+}
+
+/* GRID */
+.apps{
+  display:grid;
+  grid-template-columns: repeat(2,1fr);
+  gap:16px;
+  padding:16px;
+}
+
+/* CARD */
+.app-card{
+  background:#fff;
+  border-radius:20px;
+  padding:18px 10px;
+  text-align:center;
+  box-shadow:0 10px 24px rgba(0,0,0,.12);
+  text-decoration:none;
+  color:#000;
+}
+.app-card:active{transform:scale(.97)}
+
+/* ICON IMAGE */
+.app-icon{
+  width:64px;
+  height:64px;
+  margin:0 auto 10px;
+  border-radius:16px;
+}
+.app-card h3{
+  margin:0;
+  font-size:15px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+  <h1>Aarka.tech</h1>
+  <p>The best Somali website for downloading apps</p>
+</div>
+
+<div class="section">Latest Apps</div>
+
+<div class="apps">
+
+  <!-- WhatsApp -->
+  <a class="app-card" href="https://play.google.com/store/apps/details?id=com.whatsapp" target="_blank">
+    <img class="app-icon" src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg">
+    <h3>WhatsApp</h3>
+  </a>
+
+  <!-- Facebook -->
+  <a class="app-card" href="https://play.google.com/store/apps/details?id=com.facebook.katana" target="_blank">
+    <img class="app-icon" src="https://upload.wikimedia.org/wikipedia/commons/0/05/Facebook_Logo_%282019%29.png">
+    <h3>Facebook</h3>
+  </a>
+
+  <!-- Telegram -->
+  <a class="app-card" href="https://play.google.com/store/apps/details?id=org.telegram.messenger" target="_blank">
+    <img class="app-icon" src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg">
+    <h3>Telegram</h3>
+  </a>
+
+  <!-- YouTube -->
+  <a class="app-card" href="https://play.google.com/store/apps/details?id=com.google.android.youtube" target="_blank">
+    <img class="app-icon" src="https://upload.wikimedia.org/wikipedia/commons/b/b8/YouTube_Logo_2017.svg">
+    <h3>YouTube</h3>
+  </a>
+
+  <!-- TikTok -->
+  <a class="app-card" href="https://play.google.com/store/apps/details?id=com.zhiliaoapp.musically" target="_blank">
+    <img class="app-icon" src="https://upload.wikimedia.org/wikipedia/en/a/a9/TikTok_logo.svg">
+    <h3>TikTok</h3>
+  </a>
+
+  <!-- Quran -->
+  <a class="app-card" href="https://play.google.com/store/apps/details?id=com.quran.labs.androidquran" target="_blank">
+    <img class="app-icon" src="https://cdn-icons-png.flaticon.com/512/341/341223.png">
+    <h3>Quran</h3>
+  </a>
+
+  <!-- ChatGPT -->
+  <a class="app-card" href="https://play.google.com/store/apps/details?id=com.openai.chatgpt" target="_blank">
+    <img class="app-icon" src="https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg">
+    <h3>ChatGPT</h3>
+  </a>
+
+</div>
+
+</body>
+</html>
